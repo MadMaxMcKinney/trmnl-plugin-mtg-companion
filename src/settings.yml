@@ -1,0 +1,14 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+framework_version: 2.3.7
+serverless_language: 
+polling_url: https://api.scryfall.com/cards/random
+polling_headers: User-Agent=trmnlMTG/1.0&Accept:=*/*
+polling_body: 
+id: 22676
+name: MTG Companion
+refresh_interval: 60
